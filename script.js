@@ -1,0 +1,1 @@
+function falar(){window.open('https://wa.me/5599981711153','_blank')}
